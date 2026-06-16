@@ -1,0 +1,36 @@
+{
+  "name": "solana-squads-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A devnet learning sandbox for walking through Solana Squads basics.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lesson:00": "tsx src/lessons/00-setup.ts",
+    "lesson:01": "tsx src/lessons/01-create-multisig.ts",
+    "lesson:02": "tsx src/lessons/02-read-multisig.ts",
+    "lesson:03": "tsx src/lessons/03-fund-vault.ts",
+    "lesson:04": "tsx src/lessons/04-create-proposal.ts",
+    "lesson:05": "tsx src/lessons/05-approve-proposal.ts",
+    "lesson:06": "tsx src/lessons/06-execute-proposal.ts",
+    "lesson:07": "tsx src/lessons/07-account-abstraction.ts",
+    "lesson:08": "tsx src/lessons/08-timelock.ts",
+    "lesson:09": "tsx src/lessons/09-sub-account.ts",
+    "lesson:10": "tsx src/lessons/10-multi-party-payment.ts",
+    "lesson:11": "tsx src/lessons/11-spending-limit.ts",
+    "lesson:12": "tsx src/lessons/12-address-lookup-table.ts",
+    "lesson:core": "pnpm lesson:00 && pnpm lesson:01 && pnpm lesson:02 && pnpm lesson:03 && pnpm lesson:04 && pnpm lesson:05 && pnpm lesson:06",
+    "lesson:advanced": "pnpm lesson:07 && pnpm lesson:08 && pnpm lesson:09 && pnpm lesson:10 && pnpm lesson:11 && pnpm lesson:12",
+    "lesson:all": "pnpm lesson:core && pnpm lesson:advanced"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "@sqds/multisig": "^2.1.4",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
